@@ -17,7 +17,7 @@
 <meta name="theme-color" content="#0d0d0d">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="css/site.css?v=79">
+<link rel="stylesheet" href="css/site.css?v=82">
 </head>
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
@@ -58,27 +58,14 @@
 <section id="booking"><div class="wrap">
   <div class="eyebrow">Studio Booking</div>
   <h2>연습실 <em>예약</em></h2>
-  <p class="lead">수강생과 강사는 로그인 후 A·B홀 예약 현황을 확인할 수 있습니다. 예약 신청은 학원 카카오톡으로 받습니다.</p>
+  <p class="lead">A·B홀 예약 현황을 바로 확인할 수 있습니다. 예약 신청은 학원 카카오톡으로 받습니다.</p>
   <div class="book" id="book">
-    <div class="login">
-      <h3>Member Login</h3>
-      <p>수강생·강사 전용입니다. 계정은 학원에서 발급해 드립니다.</p>
-      <form onsubmit="event.preventDefault();document.getElementById('book').classList.add('in')">
-        <label for="mid">아이디 (휴대폰 번호)</label><input id="mid" name="phone" type="tel" inputmode="numeric" spellcheck="false" autocomplete="username" placeholder="010-0000-0000" required>
-        <label for="mpw">비밀번호</label><input id="mpw" name="password" type="password" autocomplete="current-password" required>
-        <button>로그인</button>
-      </form>
-      <div class="who"><h3 style="margin-top:4px">Welcome</h3><p>로그인되었습니다. 오른쪽에서 예약 현황을 확인하세요. 예약 신청은 학원 카카오톡으로 해 주세요.</p>
-        <button onclick="document.getElementById('book').classList.remove('in')">로그아웃</button></div>
-      <div class="sub">계정 문의 · <a href="tel:050714787882">0507-1478-7882</a></div>
-    </div>
     <div class="cal">
       <div class="cal-head"><b>연습실 예약 현황</b>
         <div class="halls"><button class="on" data-cal="91697f8c8bea17e5d51a470c34efefd2139f2a111e2d9cf75d00e8f58cb6b46d@group.calendar.google.com">A홀</button><button data-cal="a2f9922cac1dcbe2f6cee2308b4972c8103bcdca14dbeeb3fac51fe1b91c95d2@group.calendar.google.com">B홀</button></div></div>
       <div class="cal-slot"><iframe id="calframe" title="연습실 예약 현황" loading="lazy"
         src="https://calendar.google.com/calendar/embed?src=91697f8c8bea17e5d51a470c34efefd2139f2a111e2d9cf75d00e8f58cb6b46d@group.calendar.google.com&ctz=Asia%2FSeoul&mode=MONTH&showTitle=0&showPrint=0&showTabs=1&showCalendars=0"></iframe></div>
       <p class="notice">12월 예약: 강사 레슨 예약 11/16(월) 오픈 · 수강생 연습 예약 11/17(화)부터</p>
-      <div class="lock"><div><b><svg class="lk" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>회원 전용</b><span>로그인하면 예약 현황을 볼 수 있습니다</span></div></div>
     </div>
   </div>
 </div></section>
@@ -91,6 +78,6 @@
   <a class="pill" href="contact.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M3.5 10h17M8 3v4M16 3v4"/></svg>방문 예약</a>
 </div>
 
-<script src="js/site.js?v=22"></script>
+<script src="js/site.js?v=24"></script>
 </body>
 </html>

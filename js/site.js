@@ -128,3 +128,4 @@ box.innerHTML=list.map(v=>`<a href="${esc(v.link)}" target="_blank" rel="noopene
 
 // 메뉴 열림 상태를 화면낭독기에 알림(열고 닫는 곳이 여러 군데라 body class를 지켜봄)
 {const b=document.querySelector('.burger');if(b)new MutationObserver(()=>b.setAttribute('aria-expanded',document.body.classList.contains('menu-open'))).observe(document.body,{attributes:true,attributeFilter:['class']})}
+
