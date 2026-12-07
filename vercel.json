@@ -1,3 +1,7 @@
 {
-  "rewrites": [{ "source": "/news.json", "destination": "/api/news" }]
+  "rewrites": [
+    { "source": "/news.json", "destination": "/api/news" },
+    { "source": "/videos.json", "destination": "/api/videos" },
+    { "source": "/reviews.json", "destination": "/api/reviews" }
+  ]
 }
