@@ -1,0 +1,12 @@
+# 강사 실명 표 — 공개 저장소에 올리지 않는다
+names.json
+# 서버가 자동으로 만드는 파일(네이버·유튜브에서 새로 받음)
+news.json
+reviews.json
+videos.json
+img/reviews/
+# 내부 자료·맥 파일
+*.md
+.claude/
+.DS_Store
+__pycache__/
