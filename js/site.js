@@ -15,7 +15,7 @@ const KO={MON:'월',TUE:'화',WED:'수',THU:'목',FRI:'금',SAT:'토'};
 const D=["MON","TUE","WED","THU","FRI","SAT"],tt=document.getElementById('tt');
 if(tt)tt.innerHTML=D.map((d,i)=>`<h4 class="${d==='SAT'?'sat':''}" style="grid-column:${i+1};grid-row:1">${d}</h4>`).join('')+
   // 휴대폰에서는 요일 순서로 보이도록 정렬
-  T.slice().sort((x,y)=>D.indexOf(x[0])-D.indexOf(y[0])||x[1]-y[1]).map(([d,row,time,cls,who,img,k,t])=>`<div class="cls" role="button" tabindex="0" aria-label="${cls} ${who.replace('<br>',' ')} 수업 안내" data-i="${T.indexOf(T.find(r=>r[0]===d&&r[1]===row))}" data-d="${d}" data-p="${pair(T.find(r=>r[0]===d&&r[1]===row)).join(' ')}" data-t="${k==='P'?'S':k} ${t}" style="grid-column:${D.indexOf(d)+1};grid-row:${row+1}">
+  T.slice().sort((x,y)=>D.indexOf(x[0])-D.indexOf(y[0])||x[1]-y[1]).map(([d,row,time,cls,who,img,k,t])=>`<div class="cls" role="button" tabindex="0" aria-label="${cls} ${who.replace('<br>',' ')} 수업 안내" data-i="${T.indexOf(T.find(r=>r[0]===d&&r[1]===row))}" data-d="${d}" data-p="${pair(T.find(r=>r[0]===d&&r[1]===row)).join(' ')}" data-t="${k==='P'?'S P':k} ${t}" style="grid-column:${D.indexOf(d)+1};grid-row:${row+1}">
     <img src="img/${img}.jpg?v=2" alt=""><i>${k}</i><small data-d="${d}">${cls}</small><b class="${who.length>8?'long':''}">${who}</b><span>${time}</span></div>`).join('');
 // 종류 필터와 요일 필터를 함께 적용한다
 let F='all',DAY='';
@@ -24,7 +24,7 @@ function apply(){
   document.querySelectorAll('.filters [data-day]').forEach(b=>b.classList.toggle('on',b.dataset.day===DAY));
   tt.querySelectorAll('h4').forEach(h=>h.classList.toggle('dim',!!DAY&&h.dataset.day!==DAY));
   tt.querySelectorAll('.cls').forEach(c=>{const t=c.dataset.t.split(' ');
-    // 성인 가능: 성인 표시 수업 + 키즈가 아닌 스트릿 수업
+    // 성인: 성인 표시 수업 + 키즈가 아닌 스트릿 수업
     const okF=F==='all'||t.includes(F)||(F==='adult'&&t[0]==='S'&&t[1]!=='kids');
     const okD=!DAY||c.dataset.d===DAY||c.dataset.p.split(' ').includes(DAY);
     c.classList.toggle('hide',!(okF&&okD))});
