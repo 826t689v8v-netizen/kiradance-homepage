@@ -609,3 +609,5 @@ a,button,[role=button]{touch-action:manipulation;-webkit-tap-highlight-color:tra
 @media(min-width:801px){.frame::before{display:none}}
 /* 메뉴 아이콘 4개(전화·인스타·블로그·유튜브): 좁은 화면에서 잘리지 않게 */
 @media(max-width:560px){.menu .sub{gap:14px}}
+/* 시간표 필터: 모바일에서 한 줄 유지, 글자 크기 자동 조절 (2026-12-08) */
+@media(max-width:560px){.filters{flex-wrap:nowrap;gap:4px}.filters button,.filters.days button{flex:1 1 auto;min-width:0;padding:10px 2px;font-size:clamp(10px,3.3vw,13px);white-space:nowrap}}
