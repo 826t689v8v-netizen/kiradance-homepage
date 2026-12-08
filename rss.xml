@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>키라댄스 KIRA DANCE STUDIO</title>
+  <link>https://kiradance-homepage.vercel.app/</link>
+  <description>안양 평촌 댄스학원 키라댄스 홈페이지</description>
+  <language>ko</language>
+  <item>
+    <title>키라댄스 KIRA DANCE STUDIO | 안양 평촌 댄스학원 · 취미·입시</title>
+    <link>https://kiradance-homepage.vercel.app/</link>
+    <guid>https://kiradance-homepage.vercel.app/</guid>
+    <description>안양 평촌 학원가 키라댄스(KIRA DANCE). K-POP, 힙합, 왁킹, 하우스, 코레오 취미반과 예고·예대 실용무용 입시반. 문의 0507-1478-7882</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>시간표·수강료 | 키라댄스 KIRA DANCE STUDIO</title>
+    <link>https://kiradance-homepage.vercel.app/timetable.html</link>
+    <guid>https://kiradance-homepage.vercel.app/timetable.html</guid>
+    <description>키라댄스 주간 시간표와 수강료. 요일·장르별 수업, 성인·키즈 반, 체험 수업 신청 안내.</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>강사진 | 키라댄스 KIRA DANCE STUDIO</title>
+    <link>https://kiradance-homepage.vercel.app/instructors.html</link>
+    <guid>https://kiradance-homepage.vercel.app/instructors.html</guid>
+    <description>키라댄스 강사진. 왁킹, 걸리쉬, 힙합, 코레오, 하우스, K-POP 장르별 강사 소개와 수업 상담.</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>입시반 | 키라댄스 KIRA DANCE STUDIO</title>
+    <link>https://kiradance-homepage.vercel.app/admission.html</link>
+    <guid>https://kiradance-homepage.vercel.app/admission.html</guid>
+    <description>키라댄스 실용무용 입시반. 예고·예대 입시 준비, 2027 합격 결과와 합격 작품 영상.</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>전문반 | 키라댄스 KIRA DANCE STUDIO</title>
+    <link>https://kiradance-homepage.vercel.app/advanced.html</link>
+    <guid>https://kiradance-homepage.vercel.app/advanced.html</guid>
+    <description>키라댄스 전문반·오디션반·키즈크루. 매주 금요일 전문반 수업과 수업 영상.</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>소식·후기 | 키라댄스 KIRA DANCE STUDIO</title>
+    <link>https://kiradance-homepage.vercel.app/news.html</link>
+    <guid>https://kiradance-homepage.vercel.app/news.html</guid>
+    <description>키라댄스 소식과 수강생 후기. 발표회, 특강, 팝업 클래스, 오디션 공지.</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>오시는 길·상담 | 키라댄스 KIRA DANCE STUDIO</title>
+    <link>https://kiradance-homepage.vercel.app/contact.html</link>
+    <guid>https://kiradance-homepage.vercel.app/contact.html</guid>
+    <description>키라댄스 오시는 길. 경기 안양시 동안구 귀인로 202 3층(평촌 학원가). 전화 0507-1478-7882, 네이버 톡톡·인스타 DM 상담.</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+  </item>
+</channel>
+</rss>
