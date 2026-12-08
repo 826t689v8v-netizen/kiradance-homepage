@@ -1,5 +1,6 @@
-// 화면 높이는 열 때 한 번만 잰다: 인스타 앱 등에서 스크롤로 도구 막대가 사라질 때 사진·타이틀이 커지지 않게. 가로 폭이 바뀔 때(회전)만 다시 잰다
-{let w=0;const s=()=>{if(innerWidth===w)return;w=innerWidth;document.documentElement.style.setProperty('--vh',innerHeight/100+'px')};s();addEventListener('resize',s)}
+// 화면 높이를 고정해 둔다: 인스타 앱 등에서 스크롤로 도구 막대가 사라질 때 사진·버튼이 커지거나 튀지 않게.
+// 높이는 줄어들 때만 따라간다(카톡 앱처럼 열 때 막대가 늦게 자리 잡는 경우). 가로 폭이 바뀌면(회전) 새로 잰다
+{let w=0,m=0;const s=()=>{const h=innerHeight;if(innerWidth!==w){w=innerWidth;m=h}else if(h<m)m=h;else return;document.documentElement.style.setProperty('--vh',m/100+'px')};s();addEventListener('resize',s);addEventListener('load',s);setTimeout(s,500);setTimeout(s,1500)}
 // [요일, 시간, 수업, 강사, K=K-POP/S=스트릿, 대상 kids|adult|'']
 // [요일, 줄(시간대), 시간, 수업, 강사, 사진, K/S/P, 대상 kids|adult|''] - 키노트 시간표 배치 기준
 const T=[
