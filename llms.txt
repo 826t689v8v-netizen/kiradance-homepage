@@ -58,6 +58,5 @@
 - [입시반](https://kiradance-homepage.vercel.app/admission.html)
 - [전문반·오디션반·키즈크루](https://kiradance-homepage.vercel.app/advanced.html)
 - [강사진](https://kiradance-homepage.vercel.app/instructors.html)
-- [연습실·예약](https://kiradance-homepage.vercel.app/studio.html)
 - [소식·후기](https://kiradance-homepage.vercel.app/news.html)
 - [오시는 길·상담](https://kiradance-homepage.vercel.app/contact.html)

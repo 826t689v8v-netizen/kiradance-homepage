@@ -37,10 +37,6 @@ if(tt){tt.querySelectorAll('h4').forEach((h,i)=>{h.dataset.day=D[i];h.setAttribu
   h.onclick=()=>{DAY=DAY===D[i]?'':D[i];apply()};
   h.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();h.onclick()}}});
   filt(new URLSearchParams(location.search).get('f')||'all');}
-document.querySelectorAll('.halls button[data-cal]').forEach(b=>b.onclick=()=>{
-  document.querySelectorAll('.halls button').forEach(x=>x.classList.toggle('on',x===b));
-  const f=document.getElementById('calframe'),u=new URL(f.src);u.searchParams.set('src',b.dataset.cal);f.src=u;
-});
 // 수강료 링크로 이동하면 표를 펼친다
 const openFee=()=>{const f=document.querySelector('.feebox');if(f&&location.hash==='#tuition')f.open=true};
 addEventListener('hashchange',openFee);openFee();

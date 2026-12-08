@@ -84,7 +84,7 @@ body::after{content:'';position:fixed;inset:0;background:rgba(0,0,0,.55);opacity
 .bar a.pill svg{width:20px;height:20px;color:var(--acc)}
 @media(max-width:560px){.bar{left:0;right:0;bottom:14px;justify-content:center;gap:8px}.bar a.pill{padding:10px 14px;font-size:13px}.bar a.pill svg{width:18px;height:18px}}
 
-/* 꽉 찬 사진 패널 (강사·전문반·연습실) */
+/* 꽉 찬 사진 패널 (강사·전문반) */
 .panel{position:relative;height:calc(100svh - var(--head));min-height:520px;overflow:hidden;display:grid;place-items:center;text-align:center;padding:0}
 .panel:not(.hero){margin:var(--gap) var(--gap) 0}
 .panel>img{position:absolute;inset:0;object-position:center 25%;transition:transform 1.2s var(--ease)}
@@ -318,34 +318,6 @@ details[open] summary::after{content:'−'}
 details p{color:var(--mute);margin-top:10px}
 @media(max-width:800px){.flow{grid-template-columns:1fr}}
 
-/* 연습실 예약: 회원 로그인 → 캘린더 */
-.book{display:grid;grid-template-columns:340px 1fr;gap:2px;background:var(--line);border:1px solid var(--line)}
-.book>div{background:var(--bg);padding:32px}
-.login h3{font-family:Archivo;font-stretch:125%;font-weight:800;font-size:20px;text-transform:uppercase;margin-bottom:6px}
-.login p{color:var(--mute);font-size:14px;margin-bottom:22px}
-.login label{display:block;font-size:13px;color:var(--mute);margin:14px 0 6px}
-.login input{width:100%;min-height:48px;background:#0c0c0c;border:1px solid #3a3a3a;color:#fff;padding:13px 14px;font:inherit;font-size:16px}
-.login input:focus{outline:none;border-color:var(--acc)}
-.login button{width:100%;min-height:48px;margin-top:22px;padding:15px;background:#fff;color:#111;border:0;font:800 15px Archivo;font-stretch:115%;text-transform:uppercase;transition:background .2s}
-.login button:hover{background:var(--acc)}
-.login .sub{font-size:13px;color:var(--mute);margin-top:16px;text-align:center}
-.login .who{display:none}
-.cal{position:relative;min-height:520px}
-.cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;gap:12px;flex-wrap:wrap}
-.cal-head b{font-family:Archivo;font-stretch:115%;font-weight:800;font-size:20px}
-.cal-head span{font-size:12px;color:var(--mute)}
-.cal-slot{aspect-ratio:16/11;background:#fff;overflow:hidden}
-.cal-slot iframe{width:100%;height:100%;border:0}
-.halls{display:flex;gap:6px}
-.halls button{background:none;border:1px solid #555;color:#fff;padding:7px 16px;font:800 13px Archivo}
-.halls button.on{background:#fff;color:#111;border-color:#fff}
-.halls button:disabled{opacity:.35;cursor:not-allowed}
-.notice{margin-top:14px;font-size:13px;color:var(--mute)}
-.lock{position:absolute;inset:0;background:rgba(18,18,18,.82);backdrop-filter:blur(6px);display:grid;place-items:center;text-align:center;z-index:2}
-.lock b{display:block;font-size:20px;margin-bottom:6px}
-.lock span{color:var(--mute);font-size:14px}
-.in .lock{display:none}.in .login form,.in .login>h3,.in .login>p{display:none}.in .login .who{display:block}
-@media(max-width:900px){.book{grid-template-columns:1fr}}
 
 /* 오시는 길 · 연락 */
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:96px}
@@ -455,22 +427,19 @@ header img,.home header img{height:24px}
 }
 
 /* 둥근 모서리 + 유리 카드 */
-.panel:not(.hero),.who a,.dancers a,.poster,.ttbox,.steps3>div,.book,.reviews div,.map,.cal-slot{border-radius:var(--r);overflow:hidden}
+.panel:not(.hero),.who a,.dancers a,.poster,.ttbox,.steps3>div,.reviews div,.map{border-radius:var(--r);overflow:hidden}
 .passvids .th,.vids a{border-radius:14px}
 .panel .in{background:rgba(20,20,20,.28);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);border:1px solid var(--glass-b);border-radius:var(--r);padding:36px 44px;max-width:680px}
 .panel.left .in{margin:0 0 32px 32px;padding:32px 36px}
 .panel::after{background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.35))}
 .steps3>div,.reviews div,.ttbox{background:var(--glass);border-color:var(--glass-b)}
-.book{background:var(--glass-b)}
-.book>div{background:#121212}
 .poster .tag{border-radius:999px;background:rgba(255,255,255,.14);color:#fff;border:1px solid var(--glass-b);backdrop-filter:blur(8px);font-weight:500;letter-spacing:.04em}
 .poster.photo small{display:inline-flex;align-items:center;min-height:36px;padding:0 16px;border-radius:999px;background:#fff;color:#111;font-weight:600}
 
 /* 버튼·필터: 알약 */
-.filters button,.halls button,.sns a,.flow .chat span,.clsinfo .btns a,.login button,.map .navi{border-radius:999px}
+.filters button,.sns a,.flow .chat span,.clsinfo .btns a,.map .navi{border-radius:999px}
 .filters button{font:600 13px Pretendard,sans-serif;text-transform:none;border-color:var(--glass-b);background:rgba(255,255,255,.03)}
 .sns a{font:600 13px Pretendard,sans-serif;text-transform:none;border-color:var(--glass-b)}
-.login input{border-radius:12px}
 .clsinfo{border-radius:var(--r);border-color:var(--glass-b)}
 
 /* 하단 떠 있는 버튼: 더 밝은 유리 */
@@ -611,7 +580,7 @@ h2{font-weight:600}
 /* 1. 주황 점: 빛 번짐 없이 */
 .eyebrow::before{box-shadow:none}
 /* 3. 굵기 상한 700 (한글 화면 기준) */
-.wide,h2,.hero .k,.poster b,.pass-list b,em.w2,.ttlogo,.legend b,.tt h4,.cls i,.cls b,.why b,.steps3 h3,.news small,.news b,.feebox>summary,.fee h3,.login h3,.login button,.cal-head b,.halls button,.map .navi{font-weight:700!important}
+.wide,h2,.hero .k,.poster b,.pass-list b,em.w2,.ttlogo,.legend b,.tt h4,.cls i,.cls b,.why b,.steps3 h3,.news small,.news b,.feebox>summary,.fee h3,.map .navi{font-weight:700!important}
 /* 7. 호버 확대 대신 살짝 밝게 */
 .panel:hover>img,.poster.photo:hover img,.who a:hover img,.dancers a:hover img,.passvids a:hover img,.cls[role=button]:hover img,.vids a:hover img,.rv-card:hover .rv-media img{transform:none}
 .who a:hover img,.passvids a:hover img,.cls[role=button]:hover img,.vids a:hover img,.rv-card:hover .rv-media img,.panel:hover>img{filter:brightness(1.12)}
@@ -619,7 +588,6 @@ h2{font-weight:600}
 /* 8. 수업 영상 간격을 다른 카드와 같게 */
 .vids{gap:var(--gap)}.vids a{border-radius:var(--r)}
 .reviews{gap:var(--gap)}
-.lock b{display:inline-flex;align-items:center;gap:8px}.lock .lk{width:16px;height:16px}
 
 /* ===== web-design-guidelines 검수 반영 (2026-12-07) ===== */
 html{color-scheme:dark}
@@ -628,7 +596,7 @@ a,button,[role=button]{touch-action:manipulation;-webkit-tap-highlight-color:tra
 .skip{position:fixed;left:12px;top:12px;z-index:200;padding:10px 16px;border-radius:8px;background:#fff;color:#111;font-weight:600;transform:translateY(-200%)}
 .skip:focus-visible{transform:none}
 .pagehead h1.wide{font-weight:700}
-.poster.photo:focus-visible,.login input:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.poster.photo:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 .bar{bottom:calc(20px + env(safe-area-inset-bottom));right:calc(20px + env(safe-area-inset-right))}
 .clsinfo{overscroll-behavior:contain}
 @media(max-width:560px){.bar{right:0;bottom:calc(14px + env(safe-area-inset-bottom))}}
@@ -637,9 +605,6 @@ a,button,[role=button]{touch-action:manipulation;-webkit-tap-highlight-color:tra
 @media(min-width:801px){.frame .copy{max-width:min(460px,calc(44% - 56px))}}
 @media(min-width:801px) and (max-width:1100px){.frame h1 .en{font-size:3.4vw}}
 
-/* 연습실 예약: 로그인 없이 달력 바로 보기 (2026-12-07) */
-.book{grid-template-columns:1fr}
-@media(max-width:560px){.cal-slot{aspect-ratio:auto;height:480px}.book>div{padding:20px}}
 /* 히어로 불투명 유리 효과 제거 (2026-12-07) */
 @media(min-width:801px){.frame::before{display:none}}
 /* 메뉴 아이콘 4개(전화·인스타·블로그·유튜브): 좁은 화면에서 잘리지 않게 */
