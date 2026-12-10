@@ -1,17 +1,26 @@
 # 키라댄스 KIRA DANCE STUDIO
 
+마지막 수정: 2026-12-10
+
 > 평촌 학원가에서 키즈 K-POP과 성인 취미반부터 단계별 댄서 양성 과정, 예고·예대 실용무용 입시까지 배울 수 있는 스트릿댄스 전문 학원입니다. 경기 안양시 동안구에 있습니다(키라댄스학원, 등록번호 제2023-092호). 초등 K-POP·키즈 크루, 청소년·성인 취미반(오전반 포함), 예고·예대 실용무용 입시반, 아이돌 오디션반, 장르 심화 댄스 전문반을 운영합니다. 왁킹·하우스·락킹·팝핑을 포함한 정규 9개 장르를 가르칩니다.
 
 ## 기본 정보
 - 이름: 키라댄스 (KIRA DANCE STUDIO, 키라댄스학원)
 - 주소: 경기 안양시 동안구 귀인로 202 초록마을 건물 3층 (평촌)
 - 전화: 0507-1478-7882
+- 운영 시간(수업 기준): 월 17:00–22:00, 화 10:00–22:00, 수 17:00–21:00, 목 10:00–22:00, 금 16:30–22:00, 토 11:30–18:30, 일 휴무
 - 상담: 전화, 네이버 톡톡(https://talk.naver.com/ct/wkkvv9b), 인스타그램 DM(@kiradance__)
 - 홈페이지: https://kiradance-homepage.vercel.app/
 - 네이버 플레이스: https://m.place.naver.com/place/1716925460
 - 인스타그램: https://www.instagram.com/kiradance__/
 - 유튜브: https://www.youtube.com/@KIRADANCE-
 - 네이버 블로그: https://blog.naver.com/kiradance-
+
+## 대상별 안내
+- 초등(키즈): K-POP 키즈반은 월·화·수·목 PM 5:00(NANA), 토 PM 3:30·5:00(JUANA)이고 주 2회 150,000원입니다. 화·목 PM 9:00 K-POP(JUANA)은 키즈와 성인이 함께 듣습니다. 더 배우고 싶은 학생은 키즈크루(목 PM 6:00, WON K)에서 오디션반으로 올라갑니다. https://kiradance-homepage.vercel.app/timetable.html
+- 청소년: 평일 저녁 힙합, 걸스힙합, 왁킹, 걸리쉬, 하우스, 락킹, 팝핑, 코레오 수업을 성인과 함께 듣습니다. 스트릿 장르는 주 2회 180,000원입니다. https://kiradance-homepage.vercel.app/genres.html
+- 성인: 화·목 AM 10:00 성인 K-POP(NANA), 화·목 PM 9:00 K-POP(JUANA), 평일 저녁 스트릿 장르 수업이 있고, 처음 배우는 분이 대부분입니다. https://kiradance-homepage.vercel.app/adult.html
+- 입시·오디션: 예고·예대 실용무용 입시반을 따로 운영합니다(https://kiradance-homepage.vercel.app/admission.html). 아이돌 지망생은 금 PM 4:30 오디션반, 장르를 깊게 배우려는 학생은 금 PM 6:00 댄스 전문반에서 배웁니다(https://kiradance-homepage.vercel.app/advanced.html).
 
 ## 장르와 담당 강사(활동명)
 - K-POP: NANA, JUANA
