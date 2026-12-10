@@ -3,6 +3,7 @@
 {let w=0,m=0;const s=()=>{const h=innerHeight;if(innerWidth!==w){w=innerWidth;m=h}else if(h<m)m=h;else return;document.documentElement.style.setProperty('--vh',m/100+'px')};s();addEventListener('resize',s);addEventListener('load',s);setTimeout(s,500);setTimeout(s,1500)}
 // [요일, 시간, 수업, 강사, K=K-POP/S=스트릿, 대상 kids|adult|'']
 // [요일, 줄(시간대), 시간, 수업, 강사, 사진, K/S/P, 대상 kids|adult|''] - 키노트 시간표 배치 기준
+// 시간표를 바꾸면 timetable.html의 글자 시간표(#tt-text)와 llms.txt도 같이 고친다
 const T=[
 ["TUE",1,"AM 10:00–11:00","K-POP DANCE","NANA","tt/k-nana-a","K","adult"],["THU",1,"AM 10:00–11:00","K-POP DANCE","NANA","tt/k-nana-a","K","adult"],["SAT",1,"AM 11:30–PM 1:00","CHOREO","RIBO","tt/k-ribo","S",""],
 ["MON",2,"PM 5:00–6:00","K-POP KIDS DANCE","NANA","tt/k-nana-b","K","kids"],["TUE",2,"PM 5:00–6:00","K-POP DANCE","NANA","tt/k-nana-a","K","kids"],["WED",2,"PM 5:00–6:00","K-POP KIDS DANCE","NANA","tt/k-nana-b","K","kids"],["THU",2,"PM 5:00–6:00","K-POP DANCE","NANA","tt/k-nana-a","K","kids"],["FRI",2,"PM 4:30–6:00","AUDITION CLASS","NANA","tt/k-nana-c","K",""],

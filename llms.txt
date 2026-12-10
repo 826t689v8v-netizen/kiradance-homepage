@@ -58,6 +58,8 @@
 
 ## 페이지
 - [시간표·수강료](https://kiradance-homepage.vercel.app/timetable.html)
+- [청소년·성인 취미반](https://kiradance-homepage.vercel.app/adult.html)
+- [장르별 수업](https://kiradance-homepage.vercel.app/genres.html)
 - [입시반](https://kiradance-homepage.vercel.app/admission.html)
 - [전문반·오디션반·키즈크루](https://kiradance-homepage.vercel.app/advanced.html)
 - [강사진](https://kiradance-homepage.vercel.app/instructors.html)
