@@ -126,6 +126,12 @@ dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 box.innerHTML=list.map(v=>`<a href="${esc(v.link)}" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="${esc(v.thumb)}" alt="" width="480" height="360"><span class="play">▶</span><p><small>${esc(v.date)}</small>${esc(v.title)}</p></a>`).join('')}).catch(()=>{})}
 
+// 첫 화면: 마우스 위치를 -1~1로 바꿔 --mx·--my에 넣는다 → CSS가 사진·그래픽 층을 깊이별로 움직임. 터치 화면이나 '동작 줄이기' 설정이면 하지 않는다
+{const h=document.querySelector('.hero2'),v=(x,y)=>{h.style.setProperty('--mx',x);h.style.setProperty('--my',y)};
+if(h&&matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+h.addEventListener('pointermove',e=>{const r=h.getBoundingClientRect();v(((e.clientX-r.left)/r.width*2-1).toFixed(3),((e.clientY-r.top)/r.height*2-1).toFixed(3))});
+h.addEventListener('pointerleave',()=>v(0,0))}}
+
 // 메뉴 열림 상태를 화면낭독기에 알림(열고 닫는 곳이 여러 군데라 body class를 지켜봄)
 {const b=document.querySelector('.burger');if(b)new MutationObserver(()=>b.setAttribute('aria-expanded',document.body.classList.contains('menu-open'))).observe(document.body,{attributes:true,attributeFilter:['class']})}
 

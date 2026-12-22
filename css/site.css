@@ -556,6 +556,18 @@ h2{font-weight:600}
 /* 메인 상단 사진 아래를 배경색으로 부드럽게 이어지게 */
 .hero2::after{content:'';position:absolute;left:0;right:0;bottom:0;height:38%;background:linear-gradient(180deg,rgba(18,18,18,0),var(--bg) 92%);pointer-events:none;z-index:0}
 .hero2 .frame{z-index:1}
+/* 첫 화면 입체감: 마우스 위치(--mx,--my: -1~1, site.js가 넣음)를 따라 층마다 다른 거리로 움직인다. 사진은 반대쪽으로 조금, 그래픽은 같은 쪽으로 크게 */
+.hero2{--mx:0;--my:0}
+.hero2>img,.fx i{transition:transform .9s var(--ease)}
+.hero2>img{transform:translate3d(calc(var(--mx)*-14px),calc(var(--my)*-10px),0) scale(1.05)}
+.fx{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.fx i{position:absolute;border-radius:50%}
+.fx .glow{left:50%;top:45%;width:70vmax;height:70vmax;margin:-35vmax 0 0 -35vmax;background:radial-gradient(closest-side,rgba(255,107,26,.32),rgba(255,107,26,0));mix-blend-mode:screen;transform:translate3d(calc(var(--mx)*38vw),calc(var(--my)*32vh),0)}
+.fx .ring{right:8%;top:16%;width:34vmin;height:34vmin;border:1px solid rgba(255,255,255,.28);transform:translate3d(calc(var(--mx)*36px),calc(var(--my)*28px),0)}
+.fx .ring.s{right:30%;top:58%;width:12vmin;height:12vmin;border-color:var(--acc);transform:translate3d(calc(var(--mx)*64px),calc(var(--my)*48px),0)}
+.fx .dot{right:22%;top:24%;width:10px;height:10px;background:var(--acc);box-shadow:0 0 18px var(--acc);transform:translate3d(calc(var(--mx)*90px),calc(var(--my)*70px),0)}
+@media(prefers-reduced-motion:reduce){.hero2>img,.fx i{transition:none}}
+@media(max-width:800px){.fx .ring.s{display:none}}
 .banners{background:var(--bg)}
 @media(max-width:560px){.menu .sub{flex-direction:row;align-items:center;gap:18px}}
 /* 상담 버튼 아이콘 */
