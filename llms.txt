@@ -30,12 +30,12 @@
 - 하우스: ONE
 - 락킹: WOOGIE
 - 팝핑: RYUNG
-- 코레오(안무): WON K, WAANO, RIBO
+- 코레오(안무): GYURI(걸스 코레오), WON K, WAANO, RIBO
 
 ## 주간 시간표 (바뀔 수 있으니 상담 때 확인)
-- 월: PM 5:00–6:00 K-POP KIDS DANCE(NANA, 키즈) / PM 7:00–8:00 POP-UP(JASMINE) / PM 8:00–9:00 HOUSE CHOREO(ONE) / PM 9:00–10:00 CHOREO(WAANO)
+- 월: PM 5:00–6:00 K-POP KIDS DANCE(NANA, 키즈) / PM 7:00–8:00 GIRLS CHOREO(GYURI) / PM 8:00–9:00 HOUSE CHOREO(ONE) / PM 9:00–10:00 CHOREO(WAANO)
 - 화: AM 10:00–11:00 K-POP DANCE(NANA, 성인) / PM 5:00–6:00 K-POP DANCE(NANA, 키즈) / PM 7:00–8:00 HIPHOP(WON K) / PM 8:00–9:00 LOCKING(WOOGIE) / PM 9:00–10:00 K-POP DANCE(JUANA, 키즈·성인)
-- 수: PM 5:00–6:00 K-POP KIDS DANCE(NANA, 키즈) / PM 7:00–8:00 GIRLS HIPHOP(ROYE) / PM 8:00–9:00 CHOREO(WON K)
+- 수: PM 5:00–6:00 K-POP KIDS DANCE(NANA, 키즈) / PM 7:00–8:00 GIRLS HIPHOP(ROYE) / PM 8:00–9:00 CHOREO(WON K) / PM 9:00–10:00 POP-UP(팝업 클래스)
 - 목: AM 10:00–11:00 K-POP DANCE(NANA, 성인) / PM 5:00–6:00 K-POP DANCE(NANA, 키즈) / PM 6:00–7:00 KIDS TEAM(WON K, 키즈) / PM 7:00–8:00 HIPHOP(WOOJIN) / PM 8:00–9:00 GIRLISH(CAP T) / PM 9:00–10:00 K-POP DANCE(JUANA, 키즈·성인)
 - 금: PM 4:30–6:00 AUDITION CLASS(NANA) / PM 6:00–7:30 ADVANCED CLASS(CAP T · RYUNG · WON K · RIBO) / PM 8:00–9:00 WAACKING(CAP T) / PM 9:00–10:00 POPPING(RYUNG T)
 - 토: AM 11:30–PM 1:00 CHOREO(RIBO) / PM 3:30–5:00 K-POP DANCE(JUANA, 키즈) / PM 5:00–6:30 K-POP DANCE(JUANA, 키즈)
@@ -44,7 +44,8 @@
 - 키즈 K-POP 댄스 주 2회(8회) 150,000
 - K-POP 댄스 주 2회(8회) 150,000 / 주말 주 1회(4회) 140,000
 - 스트릿 댄스 주 2회(8회) 180,000 / 주말 주 1회(4회) 160,000
-- 전문반·오디션반·키즈크루·개인레슨·입시반: 학원 문의
+- 댄스 전문반(전문반 1) 260,000 / 오디션반(전문반 2) 260,000 / 키즈크루(전문반 3) 160,000
+- 개인레슨·원데이 쿠폰·입시반: 학원 문의
 
 ## 예고·예대 실용무용 입시반
 - 안무를 따라 하는 반이 아니라, 학생의 움직임과 장점을 찾아 1년에 걸쳐 1분~1분 30초 작품으로 만듭니다.

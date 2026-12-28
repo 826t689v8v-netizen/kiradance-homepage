@@ -9,10 +9,10 @@ const T=[
 ["MON",2,"PM 5:00–6:00","K-POP KIDS DANCE","NANA","tt/k-nana-b","K","kids"],["TUE",2,"PM 5:00–6:00","K-POP DANCE","NANA","tt/k-nana-a","K","kids"],["WED",2,"PM 5:00–6:00","K-POP KIDS DANCE","NANA","tt/k-nana-b","K","kids"],["THU",2,"PM 5:00–6:00","K-POP DANCE","NANA","tt/k-nana-a","K","kids"],["FRI",2,"PM 4:30–6:00","AUDITION CLASS","NANA","tt/k-nana-c","K",""],
 ["THU",3,"PM 6:00–7:00","KIDS TEAM","WON K","tt/k-wonk-a","S","kids"],["SAT",3,"PM 3:30–5:00","K-POP DANCE","JUANA","tt/k-juana","K","kids"],
 ["SAT",4,"PM 5:00–6:30","K-POP DANCE","JUANA","tt/k-juana","K","kids"],
-["MON",5,"PM 7:00–8:00","POP-UP","JASMINE","tt/k-popup","P",""],["TUE",5,"PM 7:00–8:00","HIPHOP","WON K","tt/k-wonk-b","S",""],["WED",5,"PM 7:00–8:00","GIRLS HIPHOP","ROYE","tt/k-roye","S",""],["THU",5,"PM 7:00–8:00","HIPHOP","WOOJIN","tt/k-woojin","S",""],["FRI",5,"PM 6:00–7:30","ADVANCED CLASS","CAP T · RYUNG<br>WON K · RIBO","tt/k-advanced","S",""],
+["MON",5,"PM 7:00–8:00","GIRLS CHOREO","GYURI","tt/k-gyuri","S",""],["TUE",5,"PM 7:00–8:00","HIPHOP","WON K","tt/k-wonk-b","S",""],["WED",5,"PM 7:00–8:00","GIRLS HIPHOP","ROYE","tt/k-roye","S",""],["THU",5,"PM 7:00–8:00","HIPHOP","WOOJIN","tt/k-woojin","S",""],["FRI",5,"PM 6:00–7:30","ADVANCED CLASS","CAP T · RYUNG<br>WON K · RIBO","tt/k-advanced","S",""],
 ["MON",6,"PM 8:00–9:00","HOUSE CHOREO","ONE","tt/k-one","S",""],["TUE",6,"PM 8:00–9:00","LOCKING","WOOGIE","tt/k-woogie","S",""],["WED",6,"PM 8:00–9:00","CHOREO","WON K","tt/k-wonk-c","S",""],["THU",6,"PM 8:00–9:00","GIRLISH","CAP T","tt/k-capt-a","S",""],["FRI",6,"PM 8:00–9:00","WAACKING","CAP T","tt/k-capt-b","S",""],
 ["FRI",7,"PM 9:00–10:00","POPPING","RYUNG T","tt/k-ryung","S",""],
-["MON",7,"PM 9:00–10:00","CHOREO","WAANO","tt/k-waano","S",""],["TUE",7,"PM 9:00–10:00","K-POP DANCE","JUANA","tt/k-juana","K","kids adult"],["THU",7,"PM 9:00–10:00","K-POP DANCE","JUANA","tt/k-juana","K","kids adult"]];
+["MON",7,"PM 9:00–10:00","CHOREO","WAANO","tt/k-waano","S",""],["WED",7,"PM 9:00–10:00","","POP-UP","tt/k-popup-kr","P",""],["TUE",7,"PM 9:00–10:00","K-POP DANCE","JUANA","tt/k-juana","K","kids adult"],["THU",7,"PM 9:00–10:00","K-POP DANCE","JUANA","tt/k-juana","K","kids adult"]];
 // 주2회 짝: 같은 수업·강사·시간이 다른 평일에도 있으면 함께 듣는 주 2회 수업
 const pair=r=>T.filter(x=>x!==r&&x[0]!=='SAT'&&r[0]!=='SAT'&&x[2]===r[2]&&x[3]===r[3]&&x[4]===r[4]).map(x=>x[0]);
 const KO={MON:'월',TUE:'화',WED:'수',THU:'목',FRI:'금',SAT:'토'};
@@ -48,9 +48,9 @@ addEventListener('hashchange',openFee);openFee();
 // 시간표 카드를 누르면 그 반의 안내 창을 연다
 function fee([d,,,cls,,,k]){
   if(k==='P')return '팝업 클래스 · 수강료는 학원 문의';
-  if(cls==='AUDITION CLASS')return '오디션반(전문반2) 학원 문의';
-  if(cls==='ADVANCED CLASS')return '댄스 전문반(전문반1) 학원 문의';
-  if(cls==='KIDS TEAM')return '키즈크루(전문반3) 학원 문의';
+  if(cls==='AUDITION CLASS')return '오디션반(전문반2) 260,000원';
+  if(cls==='ADVANCED CLASS')return '댄스 전문반(전문반1) 260,000원';
+  if(cls==='KIDS TEAM')return '키즈크루(전문반3) 160,000원';
   if(d==='SAT')return k==='K'?'주말 K-POP 주 1회(4회) 140,000원':'주말 스트릿 주 1회(4회) 160,000원';
   return k==='K'?'K-POP 주 2회(8회) 150,000원':'스트릿 주 2회(8회) 180,000원';
 }
@@ -62,7 +62,7 @@ function showCls(i){
   dlg.innerHTML=`<button class="x" aria-label="닫기" onclick="this.closest('dialog').close()">×</button>
   <img src="img/${img}.jpg?v=2" alt="">
   <div class="body"><div class="eyebrow">${k==='K'?'K-POP':k==='S'?'STREET':'POP-UP'} CLASS</div>
-  <h3 class="wide">${cls}</h3><b>${who}</b>
+  <h3 class="wide">${cls||who}</h3><b>${cls?who:''}</b>
   <dl><dt>시간</dt><dd>${KO[d]}요일 ${time}${pair(r).length?` · <em class="w2">주2회 ${[d,...pair(r)].sort((a,b)=>D.indexOf(a)-D.indexOf(b)).map(x=>KO[x]).join('·')}</em>`:''}</dd>
   ${same.length?`<dt>같은 수업</dt><dd>${same.join(' / ')}</dd>`:''}
   <dt>대상</dt><dd>${WHO[t]||(k==='S'?'청소년·성인':'학원 문의')}</dd>
