@@ -4,15 +4,16 @@
 // [요일, 시간, 수업, 강사, K=K-POP/S=스트릿, 대상 kids|adult|'']
 // [요일, 줄(시간대), 시간, 수업, 강사, 사진, K/S/P, 대상 kids|adult|''] - 키노트 시간표 배치 기준
 // 시간표를 바꾸면 timetable.html의 글자 시간표(#tt-text)와 llms.txt도 같이 고친다
+// 사진: 카드는 얼굴 크기·위치를 맞춰 자른 tt/c-*, 안내 창은 원본 구도 tt/k-*
 const T=[
-["TUE",1,"AM 10:00–11:00","K-POP DANCE","NANA","tt/k-nana-a","K","adult"],["THU",1,"AM 10:00–11:00","K-POP DANCE","NANA","tt/k-nana-a","K","adult"],["SAT",1,"AM 11:30–PM 1:00","CHOREO","RIBO","tt/k-ribo","S",""],
-["MON",2,"PM 5:00–6:00","K-POP KIDS DANCE","NANA","tt/k-nana-b","K","kids"],["TUE",2,"PM 5:00–6:00","K-POP DANCE","NANA","tt/k-nana-a","K","kids"],["WED",2,"PM 5:00–6:00","K-POP KIDS DANCE","NANA","tt/k-nana-b","K","kids"],["THU",2,"PM 5:00–6:00","K-POP DANCE","NANA","tt/k-nana-a","K","kids"],["FRI",2,"PM 4:30–6:00","AUDITION CLASS","NANA","tt/k-nana-c","K",""],
-["THU",3,"PM 6:00–7:00","KIDS TEAM","WON K","tt/k-wonk-a","S","kids"],["SAT",3,"PM 3:30–5:00","K-POP DANCE","JUANA","tt/k-juana","K","kids"],
-["SAT",4,"PM 5:00–6:30","K-POP DANCE","JUANA","tt/k-juana","K","kids"],
-["MON",5,"PM 7:00–8:00","GIRLS CHOREO","GYURI","tt/k-gyuri","S",""],["TUE",5,"PM 7:00–8:00","HIPHOP","WON K","tt/k-wonk-b","S",""],["WED",5,"PM 7:00–8:00","GIRLS HIPHOP","ROYE","tt/k-roye","S",""],["THU",5,"PM 7:00–8:00","HIPHOP","WOOJIN","tt/k-woojin","S",""],["FRI",5,"PM 6:00–7:30","ADVANCED CLASS","CAP T · RYUNG<br>WON K · RIBO","tt/k-advanced","S",""],
-["MON",6,"PM 8:00–9:00","HOUSE CHOREO","ONE","tt/k-one","S",""],["TUE",6,"PM 8:00–9:00","LOCKING","WOOGIE","tt/k-woogie","S",""],["WED",6,"PM 8:00–9:00","CHOREO","WON K","tt/k-wonk-c","S",""],["THU",6,"PM 8:00–9:00","GIRLISH","CAP T","tt/k-capt-a","S",""],["FRI",6,"PM 8:00–9:00","WAACKING","CAP T","tt/k-capt-b","S",""],
-["FRI",7,"PM 9:00–10:00","POPPING","RYUNG T","tt/k-ryung","S",""],
-["MON",7,"PM 9:00–10:00","CHOREO","WAANO","tt/k-waano","S",""],["WED",7,"PM 9:00–10:00","","POP-UP","tt/k-popup-kr","P",""],["TUE",7,"PM 9:00–10:00","K-POP DANCE","JUANA","tt/k-juana","K","kids adult"],["THU",7,"PM 9:00–10:00","K-POP DANCE","JUANA","tt/k-juana","K","kids adult"]];
+["TUE",1,"AM 10:00–11:00","K-POP DANCE","NANA","tt/c-nana-a","K","adult"],["THU",1,"AM 10:00–11:00","K-POP DANCE","NANA","tt/c-nana-a","K","adult"],["SAT",1,"AM 11:30–PM 1:00","CHOREO","RIBO","tt/c-ribo","S",""],
+["MON",2,"PM 5:00–6:00","K-POP KIDS DANCE","NANA","tt/c-nana-b","K","kids"],["TUE",2,"PM 5:00–6:00","K-POP DANCE","NANA","tt/c-nana-a","K","kids"],["WED",2,"PM 5:00–6:00","K-POP KIDS DANCE","NANA","tt/c-nana-b","K","kids"],["THU",2,"PM 5:00–6:00","K-POP DANCE","NANA","tt/c-nana-a","K","kids"],["FRI",2,"PM 4:30–6:00","AUDITION CLASS","NANA","tt/c-nana-c","K",""],
+["THU",3,"PM 6:00–7:00","KIDS TEAM","WON K","tt/c-wonk-a","S","kids"],["SAT",3,"PM 3:30–5:00","K-POP DANCE","JUANA","tt/c-juana","K","kids"],
+["SAT",4,"PM 5:00–6:30","K-POP DANCE","JUANA","tt/c-juana","K","kids"],
+["MON",5,"PM 7:00–8:00","GIRLS CHOREO","GYURI","tt/c-gyuri","S",""],["TUE",5,"PM 7:00–8:00","HIPHOP","WON K","tt/c-wonk-b","S",""],["WED",5,"PM 7:00–8:00","GIRLS HIPHOP","ROYE","tt/c-roye","S",""],["THU",5,"PM 7:00–8:00","HIPHOP","WOOJIN","tt/c-woojin","S",""],["FRI",5,"PM 6:00–7:30","ADVANCED CLASS","CAP T · RYUNG<br>WON K · RIBO","tt/k-advanced","S",""],
+["MON",6,"PM 8:00–9:00","HOUSE CHOREO","ONE","tt/c-one","S",""],["TUE",6,"PM 8:00–9:00","LOCKING","WOOGIE","tt/c-woogie","S",""],["WED",6,"PM 8:00–9:00","CHOREO","WON K","tt/c-wonk-c","S",""],["THU",6,"PM 8:00–9:00","GIRLISH","CAP T","tt/c-capt-a","S",""],["FRI",6,"PM 8:00–9:00","WAACKING","CAP T","tt/c-capt-b","S",""],
+["FRI",7,"PM 9:00–10:00","POPPING","RYUNG T","tt/c-ryung","S",""],
+["MON",7,"PM 9:00–10:00","CHOREO","WAANO","tt/c-waano","S",""],["WED",7,"PM 9:00–10:00","","POP-UP","tt/k-popup-kr","P",""],["TUE",7,"PM 9:00–10:00","K-POP DANCE","JUANA","tt/c-juana","K","kids adult"],["THU",7,"PM 9:00–10:00","K-POP DANCE","JUANA","tt/c-juana","K","kids adult"]];
 // 주2회 짝: 같은 수업·강사·시간이 다른 평일에도 있으면 함께 듣는 주 2회 수업
 const pair=r=>T.filter(x=>x!==r&&x[0]!=='SAT'&&r[0]!=='SAT'&&x[2]===r[2]&&x[3]===r[3]&&x[4]===r[4]).map(x=>x[0]);
 const KO={MON:'월',TUE:'화',WED:'수',THU:'목',FRI:'금',SAT:'토'};
@@ -60,7 +61,7 @@ function showCls(i){
   const r=T[i],[d,,time,cls,who,img,k,t]=r;
   const same=T.filter(x=>x!==r&&x[3]===cls&&x[4]===who).map(x=>`${KO[x[0]]} ${x[2]}`);
   dlg.innerHTML=`<button class="x" aria-label="닫기" onclick="this.closest('dialog').close()">×</button>
-  <img src="img/${img}.jpg?v=2" alt="">
+  <img src="img/${img.replace('/c-','/k-')}.jpg?v=2" alt="">
   <div class="body"><div class="eyebrow">${k==='K'?'K-POP':k==='S'?'STREET':'POP-UP'} CLASS</div>
   <h3 class="wide">${cls||who}</h3><b>${cls?who:''}</b>
   <dl><dt>시간</dt><dd>${KO[d]}요일 ${time}${pair(r).length?` · <em class="w2">주2회 ${[d,...pair(r)].sort((a,b)=>D.indexOf(a)-D.indexOf(b)).map(x=>KO[x]).join('·')}</em>`:''}</dd>
